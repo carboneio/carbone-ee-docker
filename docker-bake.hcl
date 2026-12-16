@@ -5,7 +5,7 @@
 # Every artefact downloaded from bin.carbone.io must be signed (see BUILD.md).
 
 variable "CARBONE_VERSION" {
-  default = "5.19.1"
+  default = "5.19.2"
 }
 
 variable "LO_VERSION" {
